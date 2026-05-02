@@ -1,4 +1,4 @@
-# The Messenger Matters — Minimal Replication Package
+# The Messenger Matters — Replication Package
 
 A self-contained replication package for all tables and figures in:
 
